@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Honkai Star Rail - Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="css/gallery.css">
+  <script src="js/gallery.js"></script>
+</head>
+<body onload="addTabFocus()">
+  <a href="#main_content" class="skip-link">Skip to Main Content</a>
+
+  <header>
+    <h1>Honkai Star Rail - Interactive Photo Gallery</h1>
+  </header>
+
+  <main id="main_content">
+    <div id="image">Hover over an image below to display here.</div>
+
+    <div class="gallery">
+      <img class="preview" src="image/ache.jpg" alt="Nhân vật Acheron - Hư Vô hệ Lôi" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="image/evan.jpg" alt="Nhân vật Evanescia trong Honkai Star Rail" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="image/jingyuan.jpg" alt="Tướng quân JingYuan - Tri Thức hệ Lôi" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="image/achelc.jpg" alt="Nón ánh sáng trấn phái của Acheron" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="image/evanlc.jpg" alt="Nón ánh sáng trấn phái của Evanescia" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="image/jinglc.jpg" alt="Nón ánh sáng trấn phái của JingYuan" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    </div>
+  </main>
+</body>
+</html>
